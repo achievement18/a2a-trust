@@ -1,0 +1,22 @@
+[project]
+name = "a2a-trust"
+version = "0.1.0"
+description = "Agent Card Signing, JWT Auth & Trust Scoring for A2A"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.9"
+keywords = ["a2a", "agent", "trust", "authentication", "jwt", "security"]
+
+[project.optional-dependencies]
+crypto = ["cryptography>=41.0"]
+dev = ["pytest>=7.0"]
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[tool.setuptools.packages.find]
+include = ["a2a_trust*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
